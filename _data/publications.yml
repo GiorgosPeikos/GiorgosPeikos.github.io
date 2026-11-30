@@ -11,7 +11,7 @@ top_cited:
     authors: "Georgios Peikos, S. Symeonidis, Pranav Kasela, G. Pasi"
     venue: "arXiv.org"
     year: 2023
-    citations: 20
+    citations: 21
     links:
       - label: "Semantic Scholar"
         url: "https://www.semanticscholar.org/paper/362d4e00506f9bb39d42185a0b128f8602e139a8"
@@ -47,4 +47,4 @@ most_recent:
       - label: "Semantic Scholar"
         url: "https://www.semanticscholar.org/paper/c04b62af0ba3a3994f669c468a883ce4c83af8bb"
 
-# updated: 2026-11-23T18:57:06.460983Z
+# updated: 2026-11-30T19:55:32.852584Z
