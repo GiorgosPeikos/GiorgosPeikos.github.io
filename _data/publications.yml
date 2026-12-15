@@ -19,7 +19,7 @@ top_cited:
     authors: "Georgios Peikos, Pranav Kasela, G. Pasi"
     venue: "2024 IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology (WI-IAT)"
     year: 2024
-    citations: 14
+    citations: 15
     links:
       - label: "Semantic Scholar"
         url: "https://www.semanticscholar.org/paper/0d90ff59895aafe287ebcdafa114319428a44af2"
@@ -47,4 +47,4 @@ most_recent:
       - label: "Semantic Scholar"
         url: "https://www.semanticscholar.org/paper/c04b62af0ba3a3994f669c468a883ce4c83af8bb"
 
-# updated: 2026-12-07T20:28:44.782836Z
+# updated: 2026-12-15T03:09:20.220336Z
